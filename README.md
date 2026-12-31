@@ -10,6 +10,8 @@ In 2021 I made it my career, and I've spent it shipping production apps used by 
 
 Over the years, I’ve had the opportunity to work on impactful and large-scale projects including:
 - **OBOS app** — React Native/TypeScript app for 640k+ members; activation, engagement, and A/B experimentation at scale
+- **OBOS Christmas Calendar** – built the first in-app version, used by up to 50,000 people a day (during Christmas season), and tracked down two bottlenecks when push notifications slowed the app
+- **AI agent for board tasks** – responsible for an agent that turns Azure DevOps tasks into pull requests, with a developer approving every change
 - **Flytoget TVMs** — ticket vending machines for Norway's airport express train (7M+ annual passengers): VayaPay payments, CashGuard cash handling, printers, QR scanners
 - **Hotel self-check-in kiosks** — 99.8% uptime, five lock-system vendors, Adyen payments, passport scanners via Android native modules
 - **Salita** – led frontend for one of Norway’s leading platforms for language and interpretation services handling 15,000+ monthly orders
